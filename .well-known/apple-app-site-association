@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["836W38VWYS.com.iceburgstudio.unplugme"],
+        "components": [
+          { "/": "/t/*", "comment": "UnplugMe NFC tags" }
+        ]
+      }
+    ]
+  }
+}

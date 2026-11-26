@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iceburg Studio</title>
+<style>body{font-family:-apple-system,Helvetica,Arial,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1.5rem;line-height:1.6;color:#151A23}
+h1{font-size:2rem;margin-bottom:.25rem}p{color:#5D6878}a{color:#4C42C4}</style></head>
+<body>
+<div id="tag" hidden>
+<h1>This is an UnplugMe tag</h1>
+<p>Tap it with the UnplugMe app installed on your iPhone to start or end a focus session.
+If this page opened instead, open UnplugMe and scan the tag from there.</p>
+</div>
+<div id="missing">
+<h1>Page not found</h1>
+<p><a href="/">Back to Iceburg Studio</a></p>
+</div>
+<script>
+if (location.pathname.indexOf('/t/') === 0) {
+  document.getElementById('tag').hidden = false;
+  document.getElementById('missing').hidden = true;
+  document.title = 'UnplugMe';
+}
+</script>
+</body></html>
